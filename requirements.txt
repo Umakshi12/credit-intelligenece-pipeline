@@ -1,0 +1,12 @@
+pandas
+playwright
+openai
+requests
+python-dotenv
+gspread
+google-auth
+supabase
+ddgs
+beautifulsoup4
+lxml
+openpyxl
